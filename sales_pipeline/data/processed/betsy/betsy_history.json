@@ -1,0 +1,32 @@
+[
+  {
+    "period": "2025-10",
+    "commission_total": 1633.82,
+    "line_items": [
+      "6884/2 #N/A 147.50 $         118.00 $         8.75% 10.33 $",
+      "6884/ 4 #N/A 737.50 $         590.00 $         8.75% 51.63 $",
+      "6884/8 #N/A 501.50 $         401.20 $         8.75% 35.11 $",
+      "SI1155255 COMMERCIAL ENVIRONMENTS 6488/ 4 #N/A 120.00 $         96.00 $           8.75% 8.40 $",
+      "6884/2 #N/A 1,209.5 0 $      967.60 $         8.75% 84.67 $",
+      "6884/8 #N/A 295.00 $         236.00 $         8.75% 20.65 $",
+      "SI1155412 COMMERCIAL ENVIRONMENTS 6884/2 #N/A 737.50 $         590.00 $         8.75% 51.63 $",
+      "SI1156501 COMMERCIAL ENVIRONMENTS 6264/7 #N/A 69.00 $           55.20 $           8.75% 4.83 $",
+      "OFS BRANDS SI1154929 HCA 6016/103 #N/A 5,535.0 0 $      4,428.0 0 $      8.75% 387.45 $",
+      "SOURCE INTERNA TSI1155197 COMMERCIAL ENVIRONMENTS 6884/8 #N/A 396.00 $         396.00 $         10.00% 39.60 $",
+      "STEELCASE SI1154950 OFFICE RESOURCES INC (ORI) - HUNTSVILLE 6022/ 4 #N/A 1,980.0 0 $      1,980.0 0 $      10.00% 198.00 $",
+      "SI1154981 WORKSPACE INTERIORS - KNOXVILLE 6002/7 #N/A 272.00 $         272.00 $         10.00% 27.20 $",
+      "SI1155716 OFFICE RESOURCES INC (ORI) - HUNTSVILLE 6022/ 4 #N/A 990.00 $         990.00 $         10.00% 99.00 $",
+      "COMMERCIAL EN VSI1154774 COMMERCIAL ENVIRONMENTS 6884/8 #N/A 990.00 $         990.00 $         10.00% 99.00 $",
+      "SI1154949 COMMERCIAL ENVIRONMENTS 6488/ 4 #N/A 192.00 $         192.00 $         10.00% 19.20 $",
+      "JASPER SEATING CSI1156187 WORKSPACE INTERIORS - KINGSPORT 6002/7 #N/A 2,560.0 0 $      2,560.0 0 $      10.00% 256.00 $",
+      "6298/12 7 #N/A 70.00 $           70.00 $           10.00% 7.00 $",
+      "SN8008056 WORKSPACE INTERIORS - KINGSPORT 6002/7 #N/A (2,560.00) $     (2,560.00) $     10.00% (256.00) $",
+      "6298/12 7 #N/A (70.00) $          (70.00) $          10.00% (7.00) $",
+      "11317 SI1154909 GOODWYN MILLS CAWOOD 6427/202 2 #N/A 840.00 $         840.00 $         10.00% 84.00 $",
+      "9 TO 5 SEATING SI1154651 VA MEDICAL CENTER - CLEVELAND 6000/12 #N/A 45.00 $           40.50 $           8.75% 3.54 $",
+      "OFFICE RESOURC ESI1153794 OFFICE RESOURCES INC (ORI) - HUNTSVILLE 6544/ 4 #N/A - $               - $               10.00% - $",
+      "CHEROKEE BUILDI SI1156098 ASD SKY K4912/022 BAKER DONELSON MEMPHIS 3 ,960.0 0 $      3,960.0 0 $      10.00% 396.00 $"
+    ],
+    "ingested_on": "2026-01-27"
+  }
+]
